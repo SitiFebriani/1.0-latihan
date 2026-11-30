@@ -1,0 +1,547 @@
+/* ======================= RESET DASAR ======================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #450000;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+a {
+  color: #780707;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ======================= HEADER ======================= */
+#site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dddddd;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#site-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+#site-title {
+  margin: 0;
+  font-size: 24px;
+  color: #5e0606;
+}
+
+#site-tagline {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #666666;
+}
+
+.header-extra {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: #555555;
+}
+
+.header-extra p {
+  margin: 0 8px 0 0;
+}
+
+.btn-login,
+.btn-register {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.btn-login {
+  border: 1px solid #5e0606;
+  color: #5e0606;
+}
+
+.btn-register {
+  background-color: #5e0606;
+  color: #ffffff;
+}
+
+/* ======================= MENU NAVIGASI ======================= */
+#top-menu {
+  background-color: #5e0606;
+  position: relative;
+  z-index: 10;
+}
+
+#top-menu > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#top-menu li {
+  position: relative;
+}
+
+#top-menu a {
+  display: block;
+  padding: 12px 16px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+#top-menu a:hover,
+#top-menu li:hover > a {
+  background-color: #450000;
+  text-decoration: none;
+}
+
+#top-menu .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  min-width: 150px;
+  padding: 0;
+  flex-direction: column;
+  z-index: 20;
+}
+
+#top-menu .submenu a {
+  color: #222222;
+  padding: 9px 14px;
+}
+
+#top-menu .submenu a:hover {
+  background-color: #f2eaea;
+  color: #5e0606;
+}
+
+#top-menu li:hover > .submenu {
+  display: flex;
+}
+
+/* ======================= LAYOUT UTAMA ======================= */
+#wrapper {
+  width: 90%;
+  max-width: 1140px;
+  margin: 20px auto;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+#content {
+  flex: 3;
+  min-width: 0;
+}
+
+#sidebar {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ======================= BREADCRUMB ======================= */
+#breadcrumb {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 8px 14px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+#breadcrumb span {
+  font-weight: bold;
+  color: #450000;
+}
+
+/* ======================= ARTIKEL & KONTEN ======================= */
+.post,
+#gallery,
+#comments {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.post-header h2 {
+  margin-top: 0;
+  margin-bottom: 6px;
+  color: #450000;
+}
+
+.post-meta {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 15px;
+}
+
+article figure {
+  margin: 15px 0;
+}
+
+article figure img {
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-size: 12px;
+  color: #666666;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.post h3 {
+  color: #5e0606;
+  margin-top: 22px;
+}
+
+blockquote {
+  background-color: #f0f5ff;
+  border-left: 4px solid #5e0606;
+  padding: 10px 15px;
+  margin: 15px 0;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+blockquote cite {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+pre {
+  background-color: #222222;
+  color: #f8f8f8;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+code {
+  font-family: Consolas, monospace;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+th,
+td {
+  border: 1px solid #cccccc;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #5e0606;
+  color: #ffffff;
+}
+
+.read-more {
+  font-weight: bold;
+}
+
+/* ======================= ARTIKEL TERBARU ======================= */
+#latest-posts > h2,
+#gallery > h2,
+#comments > h2 {
+  color: #450000;
+  margin-top: 0;
+}
+
+#latest-posts .post {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+#latest-posts .post img {
+  width: 170px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.post-summary {
+  min-width: 0;
+}
+
+.post-summary h3 {
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+/* ======================= GALERI ======================= */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.gallery-grid figure {
+  margin: 0;
+  border: 1px solid #e5e5e5;
+  padding: 8px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: auto;
+}
+
+/* ======================= FORM KOMENTAR ======================= */
+fieldset {
+  border: 1px solid #cccccc;
+  padding: 15px;
+}
+
+#comments input[type="text"],
+#comments input[type="email"],
+#comments select,
+#comments textarea {
+  width: 100%;
+  padding: 7px;
+  margin-top: 4px;
+  border: 1px solid #bbbbbb;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+#comments button {
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+#comments input[type="checkbox"] {
+  width: auto;
+}
+
+/* ======================= SIDEBAR ======================= */
+.widget {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 15px;
+  margin-bottom: 18px;
+}
+
+.widget-title {
+  margin-top: 0;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #5e0606;
+  font-size: 16px;
+  color: #5e0606;
+}
+
+.widget ul,
+.widget ol {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.widget li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.widget input[type="search"],
+.widget input[type="email"] {
+  width: 100%;
+  padding: 7px;
+  margin-bottom: 8px;
+  border: 1px solid #bbbbbb;
+  box-sizing: border-box;
+}
+
+.widget button {
+  padding: 7px 12px;
+  background-color: #5e0606;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.widget-about img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.widget-tags a {
+  display: inline-block;
+  background-color: #f2eaea;
+  color: #5e0606;
+  padding: 3px 8px;
+  margin: 2px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.widget-ad img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ======================= FOOTER ======================= */
+#site-footer {
+  background-color: #222222;
+  color: #dddddd;
+  padding: 25px 20px 15px;
+  margin-top: 25px;
+}
+
+.footer-columns {
+  max-width: 1140px;
+  margin: 0 auto 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-col h4 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.footer-col a {
+  color: #f2b8b8;
+}
+
+.footer-bottom {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-top: 12px;
+  border-top: 1px solid #450000;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+}
+
+/* ======================= RESPONSIF ======================= */
+@media (max-width: 800px) {
+  #wrapper {
+    width: 94%;
+    flex-direction: column;
+  }
+
+  #content,
+  #sidebar {
+    width: 100%;
+  }
+
+  .footer-columns {
+    flex-wrap: wrap;
+  }
+
+  .footer-col {
+    flex: 1 1 40%;
+  }
+}
+
+@media (max-width: 600px) {
+  #site-header {
+    padding: 15px;
+  }
+
+  .header-extra {
+    width: 100%;
+  }
+
+  #top-menu > ul {
+    padding: 0;
+  }
+
+  #top-menu > ul > li > a {
+    padding: 10px 12px;
+  }
+
+  #wrapper {
+    width: 94%;
+    margin: 14px auto;
+  }
+
+  .post,
+  #gallery,
+  #comments {
+    padding: 15px;
+  }
+
+  #latest-posts .post {
+    flex-direction: column;
+  }
+
+  #latest-posts .post img {
+    width: 100%;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
